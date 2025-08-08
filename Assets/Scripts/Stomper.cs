@@ -7,6 +7,7 @@ using UnityEngine;
 using WeaverCore;
 using WeaverCore.Components;
 using WeaverCore.Enums;
+using WeaverCore.Utilities;
 
 [ExecuteAlways]
 public class Stomper : MonoBehaviour
@@ -488,7 +489,8 @@ public class Stomper : MonoBehaviour
             }
             else if (lastCollision.gameObject.layer == LayerMask.NameToLayer("Enemies"))
             {
-                HitTaker.Hit(lastCollision.transform, gameObject, 99999, AttackType.Nail, CardinalDirection.Down);
+                //HitTaker.Hit(lastCollision.transform, gameObject, 99999, AttackType.Nail, CardinalDirection.Down);
+                EnemyHealthUtilities.DealDamage(lastCollision.transform, gameObject, 99999, AttackTypes.Nail, CardinalDirection.Down);
                 //EnemyAttackObject.SetActive(true);
                 //yield return new WaitForSeconds(0.1f);
                 for (float t = 0; t < 0.1f; t += Time.deltaTime)
