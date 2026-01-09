@@ -198,7 +198,7 @@ TextureImporter:
       213: 7848019813954953387
     second: death_to_escape00008
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -215,10 +215,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -227,9 +229,9 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
-    aniso: -1
-    mipBias: -100
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -257,8 +259,10 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -268,9 +272,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -280,9 +285,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -292,6 +298,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -308,6 +315,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.6066667, y: 0.50574714}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -329,6 +337,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5759494, y: 0.50574714}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -350,6 +359,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.53125, y: 0.4375}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -371,6 +381,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.40993786, y: 0.54658383}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -392,6 +403,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46551725, y: 0.57142854}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -413,6 +425,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4777778, y: 0.59574467}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -434,6 +447,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47191012, y: 0.6013986}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -455,6 +469,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56632656, y: 0.58867925}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -476,6 +491,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.6, y: 0.6666666}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -497,6 +513,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5204082, y: 0.53386456}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -518,6 +535,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4973822, y: 0.5139442}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -539,6 +557,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.486631, y: 0.50396824}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -560,6 +579,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47826084, y: 0.4921875}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -581,6 +601,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.54347825, y: 0.5432526}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -602,6 +623,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.53846157, y: 0.53424656}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -623,6 +645,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5268817, y: 0.53424656}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -644,6 +667,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5240641, y: 0.52901024}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -665,6 +689,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.53475934, y: 0.5416667}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -686,6 +711,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.54594594, y: 0.54137933}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -707,6 +733,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.61025643, y: 0.61133605}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -728,6 +755,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.61025643, y: 0.64529914}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -749,6 +777,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5625, y: 0.55719554}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -770,6 +799,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5625, y: 0.5608856}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -791,6 +821,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5606937, y: 0.5567765}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -812,6 +843,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56632656, y: 0.58867925}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -833,6 +865,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46892658, y: 0.52509654}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -854,6 +887,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4647303, y: 0.61264825}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -875,6 +909,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.472103, y: 0.55755395}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -896,6 +931,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46753246, y: 0.5555556}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -917,6 +953,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5201342}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -938,6 +975,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5543478, y: 0.55871886}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -959,6 +997,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47802198, y: 0.5048543}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -980,6 +1019,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.42, y: 0.5032051}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1001,6 +1041,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.38265306, y: 0.5286195}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1022,6 +1063,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45026177, y: 0.50980395}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1043,6 +1085,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56632656, y: 0.58867925}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1064,6 +1107,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.55026454, y: 0.5780591}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1085,6 +1129,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.49999997, y: 0.5849056}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1106,6 +1151,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.52, y: 0.55474454}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1127,6 +1173,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.52459013, y: 0.55474454}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1148,6 +1195,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56632656, y: 0.58867925}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1169,6 +1217,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.55026454, y: 0.5780591}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1190,6 +1239,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.40860215, y: 0.5849056}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1211,6 +1261,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46118724, y: 0.5671642}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1232,6 +1283,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45971563, y: 0.5650558}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1253,6 +1305,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.58115184, y: 0.58867925}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1274,6 +1327,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56281406, y: 0.53061223}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1295,6 +1349,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46368712, y: 0.47859922}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1316,6 +1371,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.44808745, y: 0.45736435}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1337,6 +1393,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47857141, y: 0.47668394}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1358,6 +1415,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.44444445, y: 0.5743243}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1379,6 +1437,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.46470588, y: 0.5419355}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1400,6 +1459,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4450867, y: 0.5424837}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1421,6 +1481,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.57246375, y: 0.45901638}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1442,6 +1503,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.6068965, y: 0.5120482}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1463,6 +1525,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.27777782, y: 0.4920635}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1484,6 +1547,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.58620685, y: 0.4107143}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1505,6 +1569,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.6549296, y: 0.48235297}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1526,6 +1591,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4908257, y: 0.5486111}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1547,6 +1613,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47191012, y: 0.5886525}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1568,6 +1635,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.604878, y: 0.52013427}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1589,6 +1657,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.33333334, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1610,6 +1679,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45161295, y: 0.50825083}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1631,6 +1701,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.65000004, y: 0.516129}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1652,6 +1723,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.56028366, y: 0.4516129}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -1663,6 +1735,7 @@ TextureImporter:
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
@@ -1672,9 +1745,76 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      big_roar0000: 4980649018044053507
+      big_roar0001: -8741225769225401605
+      big_roar0002: 6058448942676819611
+      big_roar0003: 1474795881953374937
+      big_roar0004: 8676976332080300438
+      big_roar0005: 2749993018855854229
+      death0000: 9021268509462861815
+      death0001: -1270462005103142848
+      death0002: 4696947349818204595
+      death0003: -3458738807932978201
+      death0004: -7564402192656998371
+      death0005: -1664932683200142053
+      death0006: 1138995811535745283
+      death_to_escape00000: -1393076309674057935
+      death_to_escape00001: 6569623796416255773
+      death_to_escape00002: -4081818287734996091
+      death_to_escape00003: -610424004098579171
+      death_to_escape00004: 8311832985732486783
+      death_to_escape00005: 1096219028808142919
+      death_to_escape00006: 1368286203532312205
+      death_to_escape00007: -3596797199468326168
+      death_to_escape00008: 7848019813954953387
+      death_to_escape00011: 9189840740452815784
+      evade0000: -3995792331380101352
+      evade0001: 1489752819701436044
+      evade0002: -4937240786676078926
+      evade0003: -8090722602994843282
+      evade0004: 5462055754752758316
+      evade0005: -6879022994772740717
+      evade0006: 4318970583622316903
+      evade0007: -1058908633510566691
+      idle0000: -3017419281794174750
+      idle0001: 3217644904375712336
+      idle0002: 6807293321393954518
+      idle0003: 4901205273184605283
+      idle0004: 987604584135355787
+      idle0005: -2847304628930026544
+      rest_to_wake0000: -1981523677683816424
+      rest_to_wake0001: 6110429147667802755
+      rest_to_wake0002: 194161687480997013
+      rest_to_wake0003: 8514109332316904689
+      rest_to_wake0004: -960749180043436159
+      roar0000: 4815205917708041524
+      roar0001: -9006834066677344951
+      roar0002: 80185564367236094
+      roar0003: 3125568665155835073
+      roar0004: -3540134838308195764
+      run0000: 7319737683187132998
+      run0001: 6688780661324505807
+      run0002: 4601007091923989808
+      run0003: -3624693819535147726
+      run0004: -8269450898201501281
+      run0005: -8360336991673969159
+      shoot0000: 5600819255388843951
+      shoot0001: -5667050243351212951
+      shoot0002: 1205680697689628192
+      shoot0003: 1551288078501649722
+      shoot0004: 3459260442886866522
+      shoot_up0000: 4725897834479010015
+      shoot_up0001: -3265355662968448798
+      shoot_up0002: 6330724245392217286
+      shoot_up0003: 3977946155913793733
+      shoot_up0004: -1892665118455411781
+      turn0000: -7590163569726617414
+      turn0001: 6994470744049181109
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

@@ -126,7 +126,7 @@ public class CrystalDropping : MonoBehaviour
 
         transform.position = new Vector3(999, 999);
         transform.SetLocalScaleXY(oldScale, oldScale);
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = false;
 
         Pooling.Destroy(this);

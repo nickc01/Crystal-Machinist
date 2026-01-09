@@ -66,7 +66,7 @@ TextureImporter:
       213: 7446688706051114061
     second: crystal_grow0005
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -83,10 +83,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -95,9 +97,9 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
-    aniso: -1
-    mipBias: -100
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -125,8 +127,10 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -136,9 +140,10 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -148,9 +153,10 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -160,6 +166,7 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -176,6 +183,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4256757, y: 0.4117647}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -197,6 +205,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.43999997, y: 0.38547486}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -218,6 +227,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.44604316, y: 0.3604651}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -239,6 +249,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45774648, y: 0.3604651}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -260,6 +271,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4375, y: 0.5121951}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -281,6 +293,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.57777774, y: 0.5090909}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -302,6 +315,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.47959185, y: 0.49999997}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -323,6 +337,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.54761904, y: 0.6212121}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -344,6 +359,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.37593985, y: 0.46829268}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -365,6 +381,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4344262, y: 0.48780486}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -386,6 +403,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.38059703, y: 0.47}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -407,6 +425,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.43650797, y: 0.465}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -428,6 +447,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4391892, y: 0.46938774}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -449,6 +469,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5419355, y: 0.4854369}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -470,6 +491,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.48979592, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -491,6 +513,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.41558444, y: 0.53333336}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -512,6 +535,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.3574297, y: 0.53072625}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -533,6 +557,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.3875, y: 0.48837212}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -554,6 +579,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45801526, y: 0.50209206}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -575,6 +601,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.4963235, y: 0.5043103}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -596,6 +623,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.45, y: 0.4657534}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
@@ -607,6 +635,7 @@ TextureImporter:
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
@@ -616,9 +645,32 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack0000: 3755407027089756501
+      attack0001: 2579345834380941993
+      attack0002: -8266258659045075217
+      attack0003: 3837194761112967626
+      attack0004: 474407109339162347
+      crystal_grow0000: 3833583286363964298
+      crystal_grow0001: -1633121792413796354
+      crystal_grow0002: 2425272191463149351
+      crystal_grow0003: 8510779883060433660
+      crystal_grow0004: 7551146481925868785
+      crystal_grow0005: 7446688706051114061
+      crystal_shot: -8194960209251497479
+      death0000: 9021268509462861815
+      death0001: -1270462005103142848
+      death0002: 4696947349818204595
+      fly0000: -2291912409947900
+      fly0001: 5534614647192728886
+      fly0002: 3476258773985572337
+      fly0003: 6741157815145070689
+      turn0000: -7590163569726617414
+      turn0001: 6994470744049181109
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

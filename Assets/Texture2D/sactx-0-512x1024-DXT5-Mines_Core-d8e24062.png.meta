@@ -45,7 +45,7 @@ TextureImporter:
       213: 21300026
     second: conveyor_belt_simple0002
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -62,10 +62,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -104,8 +106,10 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -115,9 +119,10 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -127,9 +132,10 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -139,6 +145,7 @@ TextureImporter:
     crunchedCompression: 1
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -155,6 +162,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5230119}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 153, y: -21.512283}
         - {x: -153, y: -21.512283}
@@ -221,6 +229,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5233023}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -145, y: -21.5}
         - {x: -153, y: -18.5}
@@ -273,6 +282,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5041466, y: 0.54470414}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -174.48662, y: -0.97854614}
         - {x: -182.48662, y: 4.021454}
@@ -339,6 +349,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.52337587}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -147, y: -21.496689}
         - {x: -153, y: -18.496689}
@@ -389,6 +400,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5056002, y: 0.54464716}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -157.96194, y: -2.9832497}
         - {x: -181.96194, y: 3.0167503}
@@ -463,6 +475,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.55964565}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 153, y: -21.000002}
         - {x: -153, y: -21.000002}
@@ -517,6 +530,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.58350396}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 153, y: -21}
         - {x: -153, y: -21}
@@ -569,6 +583,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.50832486, y: 0.54470414}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -179.98662, y: 5.021454}
         - {x: -180.98662, y: 5.021454}
@@ -633,6 +648,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.502769, y: 0.5634963}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: -139.98662, y: -1.4785461}
         - {x: -182.98662, y: 2.5214539}
@@ -705,6 +721,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5028027, y: 0.5386199}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 32.02565, y: -45.486626}
         - {x: -182.97435, y: -4.4866257}
@@ -776,6 +793,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.52224874}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 153, y: -22.499996}
         - {x: -153, y: -22.499996}
@@ -833,6 +851,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.50699335, y: 0.5386199}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 121.538055, y: -45.486626}
         - {x: -181.46194, y: 0.5133743}
@@ -895,6 +914,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.5510331}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 136, y: -44.46194}
         - {x: -184, y: -5.461941}
@@ -968,6 +988,7 @@ TextureImporter:
       alignment: 9
       pivot: {x: 0.5, y: 0.4997138}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline:
       - - {x: 153, y: -21.512283}
         - {x: -153, y: -21.512283}
@@ -1008,6 +1029,7 @@ TextureImporter:
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
     spriteID: 
@@ -1017,9 +1039,25 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      conveyor_belt0000: 21300024
+      conveyor_belt0001: 21300018
+      conveyor_belt0002: 21300022
+      conveyor_belt0003: 21300014
+      conveyor_belt0004: 21300008
+      conveyor_belt0005: 21300004
+      conveyor_belt0006: 21300016
+      conveyor_belt_simple0000: 21300010
+      conveyor_belt_simple0001: 21300020
+      conveyor_belt_simple0002: 21300026
+      conveyor_belt_simple0003: 21300002
+      conveyor_belt_simple0004: 21300000
+      conveyor_belt_simple0005: 21300006
+      conveyor_belt_simple0006: 21300012
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

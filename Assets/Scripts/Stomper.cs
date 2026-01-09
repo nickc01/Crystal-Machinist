@@ -7,6 +7,7 @@ using UnityEngine;
 using WeaverCore;
 using WeaverCore.Components;
 using WeaverCore.Enums;
+using WeaverCore.Utilities;
 
 [ExecuteAlways]
 public class Stomper : MonoBehaviour
@@ -220,7 +221,7 @@ public class Stomper : MonoBehaviour
         }
         var oldHeight = maximumHeight;
         maximumHeight = newHeight;
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = false;
         crystalDestroyer.SetActive(true);
         CurrentState = State.PreSmashing;
@@ -246,7 +247,7 @@ public class Stomper : MonoBehaviour
         float upVelocity = 0f;
 
         rb.isKinematic = true;
-        rb.velocity = default;
+        rb.linearVelocity = default;
 
         while (transform.position.y < prepareDestHeight)
         {
@@ -258,7 +259,7 @@ public class Stomper : MonoBehaviour
         Blurry = true;
         float currentVelocity = 0f;
 
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = false;
 
         float startTime = Time.time;
@@ -266,7 +267,7 @@ public class Stomper : MonoBehaviour
         while (transform.position.y > newHeight)
         {
             currentVelocity += smashAcceleration * Time.deltaTime;
-            rb.velocity = new Vector2(0f, -currentVelocity);
+            rb.linearVelocity = new Vector2(0f, -currentVelocity);
             mainRenderer.size = new Vector2(mainRenderer.size.x, maximumSpriteHeight - transform.position.y);
             if (Time.time >= startTime + 0.15f)
             {
@@ -287,7 +288,7 @@ public class Stomper : MonoBehaviour
         RetractTime = 0f;
 
         rb.isKinematic = true;
-        rb.velocity = default;
+        rb.linearVelocity = default;
 
         transform.SetPositionY(newHeight);
         mainRenderer.size = new Vector2(mainRenderer.size.x, maximumSpriteHeight - transform.position.y);
@@ -295,7 +296,7 @@ public class Stomper : MonoBehaviour
         heightToReach = null;
         smashRoutine = null;
 
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = true;
         crystalDestroyer.SetActive(false);
 
@@ -319,7 +320,7 @@ public class Stomper : MonoBehaviour
         {
             StopCoroutine(smashRoutine);
         }
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = false;
         crystalDestroyer.SetActive(true);
         CurrentState = State.PreSmashing;
@@ -352,7 +353,7 @@ public class Stomper : MonoBehaviour
         float upVelocity = 0f;
 
         rb.isKinematic = true;
-        rb.velocity = default;
+        rb.linearVelocity = default;
 
         //Debug.Log("RISING");
         while (transform.position.y < prepareDestHeight)
@@ -372,15 +373,15 @@ public class Stomper : MonoBehaviour
 
         float minimumResponseThreshold = smashSpeed / 1.75f;
 
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = false;
 
         float startTime = Time.time;
 
-        while (rb.velocity.y > -minimumResponseThreshold)
+        while (rb.linearVelocity.y > -minimumResponseThreshold)
         {
             currentVelocity += smashAcceleration * smashSpeedMultiplier * Time.deltaTime;
-            rb.velocity = new Vector2(0f, -currentVelocity);
+            rb.linearVelocity = new Vector2(0f, -currentVelocity);
             mainRenderer.size = new Vector2(mainRenderer.size.x, maximumSpriteHeight - transform.position.y);
             if (Time.time >= startTime + 0.15f)
             {
@@ -396,7 +397,7 @@ public class Stomper : MonoBehaviour
         var playerLayer = LayerMask.NameToLayer("Player");
         var heroBoxLayer = LayerMask.NameToLayer("Hero Box");
 
-        while (rb.velocity.y < -smashSpeed / 2f)
+        while (rb.linearVelocity.y < -smashSpeed / 2f)
         //while (!(transform.position.y < DamageHeightThreshold && rb.velocity.y >= -smashSpeed / 2f) || rb.velocity.y < 0f)
         {
             if (hitDetector.CollidedObjects.Any(obj => obj.gameObject.layer == playerLayer || obj.gameObject.layer == heroBoxLayer))
@@ -419,7 +420,7 @@ public class Stomper : MonoBehaviour
             {
                 currentVelocity = smashSpeed;
             }
-            rb.velocity -= new Vector2(0f,currentVelocity - oldVelocity);
+            rb.linearVelocity -= new Vector2(0f,currentVelocity - oldVelocity);
             mainRenderer.size = new Vector2(mainRenderer.size.x, maximumSpriteHeight - transform.position.y);
             yield return null;
         }
@@ -488,7 +489,7 @@ public class Stomper : MonoBehaviour
             }
             else if (lastCollision.gameObject.layer == LayerMask.NameToLayer("Enemies"))
             {
-                HitTaker.Hit(lastCollision.transform, gameObject, 99999, AttackType.Nail, CardinalDirection.Down);
+                EnemyHealthUtilities.DealDamage(lastCollision.transform, gameObject, 99999, AttackTypes.Nail, CardinalDirection.Down);
                 //EnemyAttackObject.SetActive(true);
                 //yield return new WaitForSeconds(0.1f);
                 for (float t = 0; t < 0.1f; t += Time.deltaTime)
@@ -560,7 +561,7 @@ public class Stomper : MonoBehaviour
         //rb.isKinematic = false;
 
         rb.isKinematic = true;
-        rb.velocity = default;
+        rb.linearVelocity = default;
 
         //Debug.Log("RISING UP");
 
@@ -581,7 +582,7 @@ public class Stomper : MonoBehaviour
         heightToReach = null;
         smashRoutine = null;
 
-        rb.velocity = default;
+        rb.linearVelocity = default;
         rb.isKinematic = true;
         crystalDestroyer.SetActive(false);
 

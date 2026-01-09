@@ -150,7 +150,7 @@ public class CrystalShotMove : CrystalMachinistMove
             else
             {
                 lastXPos = currentPos;
-                Boss.RB.velocity = Boss.RB.velocity.With(x: movingVelocity);
+                Boss.RB.linearVelocity = Boss.RB.linearVelocity.With(x: movingVelocity);
             }
         }
     }
@@ -309,7 +309,7 @@ public class CrystalShotMove : CrystalMachinistMove
 
             var instance = Pooling.Instantiate(shotPrefab, laserMove.EmitterTransform.position, laserMove.EmitterTransform.rotation * extraRotation);
 
-            instance.GetComponent<Rigidbody2D>().velocity = ((laserMove.EmitterTransform.rotation * extraRotation) * Vector2.right) * shotVelocity;
+            instance.GetComponent<Rigidbody2D>().linearVelocity = ((laserMove.EmitterTransform.rotation * extraRotation) * Vector2.right) * shotVelocity;
         }
     }
 

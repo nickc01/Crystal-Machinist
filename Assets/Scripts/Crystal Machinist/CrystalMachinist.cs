@@ -207,6 +207,17 @@ public class CrystalMachinist : Boss
         }
     }
 
+    float updateRate = 0;
+
+    void Update()
+    {
+        if (updateRate <= 0)
+        {
+            MainRenderer.sharedMaterial = flasher.CustomFlasherMaterial;
+            updateRate = 1f;
+        }
+    }
+
     IEnumerator StartupRoutine()
     {
         HealthComponent.Invincible = true;
@@ -428,9 +439,9 @@ public class CrystalMachinist : Boss
         var flashLoop = StartCoroutine(FlashLoop());
         //flasher.flashInfectedLoop();
 
-        var prevVelocity = RB.velocity;
+        var prevVelocity = RB.linearVelocity;
         RB.isKinematic = true;
-        RB.velocity = default;
+        RB.linearVelocity = default;
 
         Vector3 startPos = transform.position;
         var playerPos = Player.Player1.transform.position;
@@ -449,11 +460,11 @@ public class CrystalMachinist : Boss
 
         RB.gravityScale = 1f;
         RB.isKinematic = false;
-        RB.velocity = deathVelocity;
+        RB.linearVelocity = deathVelocity;
 
         if (playerPos.x >= transform.position.x)
         {
-            RB.velocity = deathVelocity.With(x: -deathVelocity.x);
+            RB.linearVelocity = deathVelocity.With(x: -deathVelocity.x);
         }
 
         Animator.PlayAnimation("Death Air");
@@ -518,20 +529,20 @@ public class CrystalMachinist : Boss
             }
         }
 
-        RB.velocity = newVelocity;
+        RB.linearVelocity = newVelocity;
 
 
         yield return null;
 
-        RB.velocity = newVelocity;
+        RB.linearVelocity = newVelocity;
 
         yield return null;
 
         var jumpMove = GetComponent<JumpMove>();
 
-        while(RB.velocity.y > 0f)
+        while(RB.linearVelocity.y > 0f)
         {
-            RB.velocity = new Vector2(newVelocity.x, RB.velocity.y);
+            RB.linearVelocity = new Vector2(newVelocity.x, RB.linearVelocity.y);
             yield return null;
         }
 

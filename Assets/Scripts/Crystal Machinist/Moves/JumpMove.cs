@@ -148,7 +148,7 @@ public class JumpMove : CrystalMachinistMove
             Boss.RB.isKinematic = false;
         }
 
-        Boss.RB.velocity = velocity;
+        Boss.RB.linearVelocity = velocity;
 
         Boss.TurnTowardsPlayerInstant();
 
@@ -157,9 +157,9 @@ public class JumpMove : CrystalMachinistMove
         //Debug.Log("JUMPING");
         //Wait untill the boss is falling
 
-        while (Boss.RB.velocity.y > 0f)
+        while (Boss.RB.linearVelocity.y > 0f)
         {
-            Boss.RB.velocity = Boss.RB.velocity.With(x: velocity.x);
+            Boss.RB.linearVelocity = Boss.RB.linearVelocity.With(x: velocity.x);
             yield return null;
         }
         //yield return new WaitUntil(() => Boss.RB.velocity.y <= 0f);
@@ -180,7 +180,7 @@ public class JumpMove : CrystalMachinistMove
 
         //Debug.Log("LANDING");
 
-        Boss.RB.velocity = default;
+        Boss.RB.linearVelocity = default;
 
         if (!Boss.MainCollider.enabled)
         {

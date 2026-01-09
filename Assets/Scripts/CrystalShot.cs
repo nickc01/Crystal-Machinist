@@ -94,7 +94,7 @@ public class CrystalShot : MonoBehaviour, IHittable, IOnPool
                 //float z = Mathf.Atan2(velocity.y, velocity.x) * (180f / Mathf.PI) + 90f;
                 //transform.localEulerAngles = new Vector3(0f, 0f, z);
 
-                float velocityAngle = MathUtilities.CartesianToPolar(rb2d.velocity).x;
+                float velocityAngle = MathUtilities.CartesianToPolar(rb2d.linearVelocity).x;
 
                 transform.SetZLocalRotation(velocityAngle + 90f);
 
@@ -117,9 +117,9 @@ public class CrystalShot : MonoBehaviour, IHittable, IOnPool
                 {
                     var x = 30f * Mathf.Cos(lastHit.Direction * (Mathf.PI / 180f));
                     var y = 30f * Mathf.Sin(lastHit.Direction * (Mathf.PI / 180f));
-                    rb2d.velocity = new Vector2(x, y);
+                    rb2d.linearVelocity = new Vector2(x, y);
 
-                    float velocityAngle = MathUtilities.CartesianToPolar(rb2d.velocity).x;
+                    float velocityAngle = MathUtilities.CartesianToPolar(rb2d.linearVelocity).x;
 
                     transform.SetZLocalRotation(velocityAngle + 90f);
 
@@ -156,7 +156,7 @@ public class CrystalShot : MonoBehaviour, IHittable, IOnPool
             animator.PlayAnimation("Crystal Grow");
         }
 
-        rb2d.velocity = default;
+        rb2d.linearVelocity = default;
         rb2d.isKinematic = true;
 
         transform.SetRotationZ(UnityEngine.Random.Range(0f,360f));
